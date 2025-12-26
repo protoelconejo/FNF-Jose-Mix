@@ -1,0 +1,25 @@
+{
+  "version": "2.2.4",
+  "timeFormat": "ms",
+  "artist": "Starving Marlene",
+  "charter": "Proto el conejo",
+  "playData": {
+    "ratings": { "easy": 0, "normal": 0, "hard": 1 },
+    "stage": "mainStageErect",
+    "characters": {
+      "player": "jose",
+      "opponent": "gf",
+      "instrumental": "jose",
+      "altInstrumentals": []
+    },
+    "difficulties": ["easy", "normal", "hard"],
+    "noteStyle": "funkin",
+    "album": "volume1j",
+    "stickerPack": "bonus-tutorial",
+    "previewStart": 0,
+    "previewEnd": 15000
+  },
+  "songName": "Tutorial (Jose Mix)",
+  "timeChanges": [{ "d": 4, "n": 4, "t": -1, "bt": [4, 4, 4, 4], "bpm": 100 }],
+  "generatedBy": "Chart Editor Import (FNF Legacy)"
+}
